@@ -1,2 +1,2 @@
 Welcome to the sprite-sheet-packer wiki!
-![Screen shot](https://www.dropbox.com/s/0dmc977g6v21tup/Screenshot%202015-12-22%2010.35.47.png?dl=0)
+![Screen shot](https://photos-6.dropbox.com/t/2/AAC7tZRm4W2ctOSU9FhLb-Cnk0VwzHi3b1N-pORLtxqFeQ/12/63914190/png/32x32/1/_/1/2/Screenshot%202015-12-22%2010.35.47.png/EM3MyDEY3YkIIAIoAg/cWcURFpJ4NEuTCWijnGANLRSkzbiMiMiHU51xYCj8PM?size=1600x1200&size_mode=3)
